@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*_BACKUP.md
+*.bak
+
+# Brain/Artifacts (if any local)
+.gemini/
+brain/
